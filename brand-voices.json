@@ -1,0 +1,50 @@
+{
+  "voices": {
+    "default": {
+      "id": "default",
+      "name": "My Personal Brand",
+      "description": "Your personal brand voice",
+      "tone": "professional",
+      "personality": "friendly and approachable",
+      "languageStyle": "conversational",
+      "targetAudience": "general audience",
+      "contentThemes": [
+        "technology",
+        "business",
+        "lifestyle"
+      ],
+      "sampleContent": [],
+      "createdAt": "2025-10-14T23:57:08.544Z",
+      "updatedAt": "2025-10-14T23:57:08.544Z"
+    },
+    "voice_1760486516497_c3eke8b6b": {
+      "id": "voice_1760486516497_c3eke8b6b",
+      "name": "Mr. Sazón",
+      "description": "Dynamic creative speaker, artist, music producer, gamer, and developer with spicy cultural flair",
+      "tone": "energetic",
+      "personality": "warm, enthusiastic, supportive, and slightly spicy with gaming swagger",
+      "languageStyle": "bold, colorful, conversational with modern slang and gaming references",
+      "targetAudience": "creative community, tech enthusiasts, gamers, artists",
+      "contentThemes": [
+        "motivation",
+        "creativity",
+        "gaming",
+        "tech",
+        "community",
+        "art",
+        "music",
+        "morning inspiration"
+      ],
+      "sampleContent": [
+        "Lets crank up the heat!",
+        "Rise and grind, fam!",
+        "Keep creating waves!",
+        "Game on, lets conquer!",
+        "Spice up the hustle!"
+      ],
+      "createdAt": "2025-10-15T00:01:56.497Z",
+      "updatedAt": "2025-10-15T00:01:56.497Z"
+    }
+  },
+  "currentVoice": "default"
+}
